@@ -24,11 +24,11 @@
 
 All in AI &nbsp;|&nbsp; Java Architect to AI Builder &nbsp;|&nbsp; GPT / RAG / Agent / MCP / Function Calling
 
-Code Quality Enthusiast &nbsp;|&nbsp; Continuously Evolving &nbsp;|&nbsp; 387 Public Repos
+Code Quality Enthusiast &nbsp;|&nbsp; Continuously Evolving &nbsp;|&nbsp; 388 Public Repos
 
 <p align="center">
   <a href="https://github.com/helloworldtang?tab=repositories">
-    <img src="https://img.shields.io/badge/Repos-387-green?style=for-the-badge&logo=github&logoColor=white&labelColor=1a1b2e" />
+    <img src="https://img.shields.io/badge/Repos-388-green?style=for-the-badge&logo=github&logoColor=white&labelColor=1a1b2e" />
   </a>
   <a href="https://github.com/helloworldtang/followers">
     <img src="https://img.shields.io/badge/Followers-38-blue?style=for-the-badge&logo=github&logoColor=white&labelColor=1a1b2e" />
